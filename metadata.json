@@ -1,0 +1,6 @@
+{
+  "name": "Topup Hunt",
+  "description": "Topup Hunt - FF Diamond Topup By Bkash, Nagad & Rocket with Admin Rate Control and Order Management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
